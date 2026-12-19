@@ -1,0 +1,19 @@
+{
+  "name": "SPIRIT — Água Tónica",
+  "short_name": "SPIRIT",
+  "description": "Descubra o universo SPIRIT: produtos, mixologia, eventos e campanhas.",
+  "lang": "pt",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#170d20",
+  "theme_color": "#170d20",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
